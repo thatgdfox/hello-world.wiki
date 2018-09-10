@@ -3,6 +3,6 @@ Here's a heading
 Here's a subheading
 1. Step 1
 1. Nother step
-1. * Bullet for nuther step
+* 1. * Bullet for nuther step
 1. * Nuther bullet for nuther step
 
