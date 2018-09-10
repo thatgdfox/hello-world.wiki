@@ -17,10 +17,10 @@ Here's a [[link back to the Home page for this wiki | Home]], formatted as an in
 #### Nuther other other (h4?)
 Hi.
 ##### Do Five Pound Signs Give You an H5?
-Survey says, ?
+Survey says, YES
 ###### Do Six Pound Signs Give You an H6?
-Survey says, ?
+Survey says, YES
 ####### Do Seven Pound Signs Give You an H7?
-Survey says, ?
+Survey says, NO.
 ######## Do Eight Pound Signs Give You an H8?
-Survey says, ?
+Survey says, NO. 
