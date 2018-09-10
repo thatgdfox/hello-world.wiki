@@ -1,1 +1,2 @@
-Trying to add another sidebar by titling another topic "_Sidebar"
+Trying to add another sidebar by titling another topic "_Sidebar". 
+Actually, you can't use the same title as another wiki topic, so I named it "_Sidebar2". When I did, it became the active sidebar topic for the wiki.
