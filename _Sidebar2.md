@@ -1,2 +1,0 @@
-Trying to add another sidebar by titling another topic "_Sidebar". 
-Actually, you can't use the same title as another wiki topic, so I named it "_Sidebar2". When I did, it became the active sidebar topic for the wiki. By which I mean that only _Sidebar2 displayed as a sidebar and there does not seem to be a way to view the original _Sidebar topic?
