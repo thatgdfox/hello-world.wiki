@@ -15,3 +15,12 @@ ___Questions/Things to learn___
 ### Other other (h3)
 Here's a [[link back to the Home page for this wiki | Home]], formatted as an internal ref.
 #### Nuther other other (h4?)
+Hi.
+##### Do Five Pound Signs Give You an H5?
+Survey says, ?
+###### Do Six Pound Signs Give You an H6?
+Survey says, ?
+####### Do Seven Pound Signs Give You an H7?
+Survey says, ?
+######## Do Eight Pound Signs Give You an H8?
+Survey says, ?
