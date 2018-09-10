@@ -10,4 +10,5 @@ __Questions/Things to learn__
 - [x] What's my name? 
 - [ ] How does one create a paragraph return in markdown? Most whitespace is ignored. 
 
+__*Other*__
 Here's a [[link back to the Home page for this wiki | Home]], formatted as an internal ref.
