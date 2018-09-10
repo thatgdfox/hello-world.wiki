@@ -3,7 +3,7 @@ Some pros and cons of documenting with the github wiki
 __Pros__
 * There is a history you can track for each topic. If you click edit, you can then see each edit with edit comment and other related metadata. You can also diff the versions. 
 
-*Cons*
+***Cons***
 * If you want to view the history for a page, you have to go to the page and click Edit.
 
 __Questions__
