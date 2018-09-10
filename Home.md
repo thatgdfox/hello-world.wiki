@@ -1,10 +1,10 @@
 Welcome to the hello-world wiki! More specifically, Greg's Hello World wiki. I'm wondering if we can use github to document our runbooks. 
 Here's a heading
 Here's a subheading
-1. Step 1
-1. Nother step
-   * Bullet for nuther step
-1. * Nuther bullet for nuther step
+* Bullet
+* Bullet
+   * 3 spaces before gives you nested bullet
+   * and again
 
 1. Item 1
 1. Item 2
