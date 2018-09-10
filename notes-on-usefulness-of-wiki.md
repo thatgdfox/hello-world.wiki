@@ -9,7 +9,7 @@ Some pros and cons of documenting with the github wiki
 __Questions/Things to learn__
 - [x] What's my name? 
 - [x] How does one create a paragraph return in markdown? Most whitespace is ignored. (Discovered one way is to use the slash as an escape character and follow it with a carriage return.
-- [] Why are we here?
+- [ ] Why are we here?
 
 __*Other*__
 \
