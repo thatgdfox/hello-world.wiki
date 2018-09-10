@@ -6,5 +6,6 @@ Some pros and cons of documenting with the github wiki
 ***Cons***
 * If you want to view the history for a page, you have to go to the page and click Edit.
 
-__Questions__
-* How does one create a paragraph return in markdown? Most whitespace is ignored. 
+__Questions/Things to learn__
+- [x] What's my name? 
+- [ ] How does one create a paragraph return in markdown? Most whitespace is ignored. 
