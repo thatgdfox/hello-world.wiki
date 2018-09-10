@@ -1,0 +1,1 @@
+This is a sidebar (not to be confused with a sidecar).
